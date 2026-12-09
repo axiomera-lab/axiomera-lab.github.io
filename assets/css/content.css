@@ -1,0 +1,22 @@
+/* Additions only. The approved site stylesheet and animation engine are unchanged. */
+.content-nav{display:flex;position:static;flex-wrap:wrap;gap:12px 24px;padding:22px 0;margin-bottom:24px;font-size:14px;color:var(--muted);background:transparent}
+main>.content-nav{padding:24px 7%;margin:0;border-bottom:1px solid var(--line)}
+.people{grid-template-columns:repeat(2,minmax(0,1fr))}
+.portrait{display:block;width:100%;height:320px;object-fit:contain;object-position:center;background:var(--bg);border-radius:6px;margin-bottom:24px}
+.profile-links{display:flex;flex-wrap:wrap;gap:12px 22px;font-size:14px;overflow-wrap:anywhere}
+.profile-links a,.reading p a,.publication h3 a{text-decoration:underline;text-underline-offset:4px;color:var(--accent)}
+.institution,.funding{display:flex;align-items:center;gap:30px;max-width:950px;margin-top:30px}
+.institution-logo{width:210px;max-height:120px;object-fit:contain;background:white;padding:14px;border-radius:4px}
+.news-controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:24px}
+.news-controls button{font:inherit;font-size:13px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:10px 14px;cursor:pointer}
+.news-track.enhanced{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;scrollbar-width:thin;margin-top:20px}
+.news-track.enhanced article{flex:0 0 calc((100% - 32px)/3);scroll-snap-align:start;min-width:0}
+.reading{max-width:900px}.reading h3,.subheading{margin-top:40px}.technical{max-width:100%;height:auto}
+.publication{padding:28px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.filters{display:flex;flex-wrap:wrap;gap:18px;margin:32px 0}.filters label{display:grid;gap:8px;font-size:14px}
+.filters input,.filters select{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:10px;max-width:100%}
+details{margin-top:18px}summary{cursor:pointer;color:var(--accent)}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;padding:20px;background:var(--panel)}
+.page-title{font-size:clamp(36px,5vw,70px);line-height:1.05;letter-spacing:-.055em;margin:20px 0 25px}
+[hidden]{display:none!important}li{margin-bottom:10px}.content-nav a:hover,.profile-links a:hover,.news-track a:hover,.publication a:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1000px){.news-track.enhanced article{flex-basis:calc((100% - 16px)/2)}}
+@media(max-width:760px){.people{grid-template-columns:1fr}.news-track.enhanced article{flex-basis:100%}.institution,.funding{align-items:flex-start;flex-direction:column;gap:16px}.portrait{height:300px}.content-nav{display:flex;flex-direction:row}.filters label{width:100%}}

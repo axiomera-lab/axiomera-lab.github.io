@@ -1,0 +1,5 @@
+[
+  {"title":"Trustworthy learning","summary":"Generative modelling, machine unlearning, robustness, uncertainty and reproducible learning systems.","tags":"Learning theory · Privacy · Reliability"},
+  {"title":"Responsible healthcare AI","summary":"Medical image reconstruction, physiological forecasting and evaluation of AI methods for clinical research.","tags":"Imaging · Digital health · Validation"},
+  {"title":"AI governance & assurance","summary":"Mathematical foundations of AI, data transparency, technical evidence and testable approaches to responsible deployment.","tags":"Transparency · Accountability · Evidence"}
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "neil-vaughan",
+    "name": "Professor Neil Vaughan",
+    "founder": true,
+    "role": "Professor",
+    "institution": "University of Exeter",
+    "department": "Clinical and Biomedical Sciences",
+    "email": "N.Vaughan@exeter.ac.uk",
+    "photo": "assets/img/people/neil-vaughan.png",
+    "bio": "Professor Neil Vaughan is a Professor in Clinical and Biomedical Sciences at the University of Exeter. His research connects computational modelling and machine learning with healthcare, including medical simulation, visual impairment and diabetes technologies.",
+    "interests": [
+      "Artificial intelligence",
+      "Machine learning",
+      "Computational modelling",
+      "Healthcare technologies",
+      "Medical simulation",
+      "Interdisciplinary research"
+    ],
+    "links": {
+      "University profile": "https://experts.exeter.ac.uk/34310-neil-vaughan",
+      "Research publications": "https://experts.exeter.ac.uk/34310-neil-vaughan/publications",
+      "ORCID": "https://orcid.org/0000-0001-5038-6560"
+    },
+    "category": "Principal Investigators"
+  },
+  {
+    "id": "snehil-kumar",
+    "name": "Snehil Kumar",
+    "founder": true,
+    "role": "EPSRC-funded Doctoral Researcher",
+    "category": "Doctoral Researchers",
+    "institution": "University of Exeter",
+    "department": "Clinical and Biomedical Sciences",
+    "email": "sk895@exeter.ac.uk",
+    "photo": "assets/img/people/snehil-kumar.jpeg",
+    "bio": "Snehil Kumar is an EPSRC-funded Doctoral Researcher in Clinical and Biomedical Sciences at the University of Exeter. His doctoral research investigates retrospective motion correction in functional magnetic resonance imaging. His wider interests connect trustworthy and generative AI with medical imaging, scientific software and AI governance.",
+    "interests": [
+      "Generative artificial intelligence",
+      "Trustworthy machine learning",
+      "Medical imaging",
+      "Machine unlearning",
+      "Physiological forecasting",
+      "Scientific software",
+      "AI governance"
+    ],
+    "links": {},
+    "projectTitle": "Retrospective motion correction in functional magnetic resonance imaging",
+    "funding": "Engineering and Physical Sciences Research Council (EPSRC) doctoral studentship"
+  }
+]
